@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /World-Travel-Guide/client-
+
+Sitemap: https://baagency25-alt.github.io/World-Travel-Guide/sitemap.xml
